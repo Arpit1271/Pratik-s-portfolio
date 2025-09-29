@@ -1,0 +1,447 @@
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: hsl(224, 71.4%, 4.1%);
+  --color: hsl(210deg 20% 98%);
+  --seccolor: hsl(217.9 10.6% 64.9%);
+  --tercolor: rgb(107 114 128);
+}
+
+.white-tags {
+  background-color: hsl(210, 20%, 98%);
+  color: hsl(220.9, 39.3%, 11%);
+  font-size: x-small;
+  font-weight: 900 !important;
+  text-decoration: none;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  margin-left: 7px;
+}
+
+.white-tags:hover {
+  background-color: #96999E;
+}
+
+.white-tags-2 {
+  margin-left: 0px !important;
+}
+
+.white-tags-3 {
+  font-size: 15px;
+  padding-left: 19px;
+  padding-right: 17px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif !important;
+  font-weight: 400 !important;
+}
+
+.white-tags-3 img {
+  position: relative;
+  top: 5px;
+  width: 22px;
+  height: 22px;
+}
+
+.divider {
+  padding: 6px !important;
+  border: 0px !important;
+}
+
+.divider-2 {
+  padding: 3px !important;
+  border: 0px !important;
+}
+
+.developer-name-description-profilephoto {
+  margin-top: 60px;
+  color: var(--color);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+}
+.developer-name-description-profilephoto h1 {
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.developer-name-description-profilephoto p {
+  color: var(--seccolor);
+  padding: 7px;
+  padding-left: 0px;
+  font-size: 14px;
+}
+
+.map {
+  display: block;
+  color: var(--seccolor);
+  padding: 7px;
+  padding-left: 0px;
+  padding-top: 0px;
+  padding-bottom: 12px;
+  font-size: x-small;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.map-image {
+  width: 4px;
+  height: 4px;
+  position: relative;
+  top: 3px;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+  border: 1.2px solid rgb(31, 41, 55);
+  border-radius: 7px;
+  padding: 6px;
+  opacity: 1;
+  color: #F9FAFB;
+}
+
+.social-icon:hover {
+  background-color: rgba(240, 255, 255, 0.1803921569);
+  transition: 0.3s;
+  filter: brightness(1);
+}
+
+.profilephoto {
+  height: 118px;
+  width: 153px;
+}
+
+
+
+.about-me-header {
+  margin: auto;
+  padding-top: 35px;
+  width: 60%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.about-me-header h1 {
+  color: var(--color);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+}
+
+.about-me-header p {
+  color: var(--seccolor);
+  padding: 7px;
+  padding-left: 0px;
+  font-size: 14px;
+  line-height: 20px;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.work-experience-header {
+  margin: auto;
+  padding-top: 35px;
+  width: 60%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.work-experience-header div {
+  border: 1px solid rgb(51, 65, 85);
+  padding: 15px 8px;
+  border-radius: 5px;
+}
+
+.work-experience-header h1 {
+  color: var(--color);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  padding-bottom: 20px;
+}
+
+.work-experience-header h3 {
+  color: var(--color);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.work-experience-header h4 {
+  color: var(--color);
+  font-size: 14px;
+  font-weight: initial;
+  padding: 7px 0px;
+}
+
+.work-experience-date {
+  color: var(--seccolor);
+  margin-left: 250px;
+}
+
+.work-experience-header li {
+  color: var(--seccolor);
+  font-size: 12px;
+}
+
+.education {
+  margin: auto;
+  padding-top: 35px;
+  width: 60%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.education div {
+  border: 1px solid rgb(51, 65, 85);
+  padding: 25px 15px;
+  border-radius: 5px;
+}
+
+.education h1 {
+  color: var(--color);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  padding-bottom: 20px;
+}
+
+.education h3 {
+  color: var(--color);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.education-date {
+  color: var(--tercolor);
+  margin-left: 421px;
+}
+
+.education p {
+  color: var(--seccolor);
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.education-date-2nd {
+  color: var(--tercolor);
+  margin-left: 451px;
+}
+
+.education-date-3rd {
+  color: var(--tercolor);
+  margin-left: 425px;
+}
+
+.ed {
+  text-align: right;
+}
+
+.skills {
+  margin: auto;
+  padding-top: 35px;
+  width: 61%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.skills h1 {
+  color: var(--color);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.projects h1 {
+  color: var(--color);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.projects,
+.open-source {
+  margin: auto;
+  padding-top: 35px;
+  padding-bottom: 10px;
+  width: 60%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: var(--color);
+}
+
+.project-items,
+.open-source-items {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.project-items h3 {
+  color: var(--color);
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  padding: 5px 0px;
+}
+
+.project-items p,
+.open-source-header p {
+  color: var(--seccolor);
+  font-size: 14px;
+  padding-bottom: 8px;
+}
+
+.project-items-header,
+.open-source-header {
+  border: 1px solid rgb(51, 65, 85);
+  border-radius: 3px;
+  width: 18%;
+  padding-left: 20px;
+  padding-bottom: 16px;
+}
+
+.open-source-items {
+  padding-bottom: 25px;
+}
+
+.open-source-header {
+  position: relative;
+  right: 250px;
+}
+
+.open-source-header h3 {
+  color: var(--color);
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  padding: 5px 0px;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  color: var(--seccolor);
+  text-align: center;
+  border-top: 1px solid rgb(51, 65, 85);
+  background-color: hsl(224, 71.4%, 4.1%);
+}
+
+.bottom-nav p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+/* 
+.headerblock:hover {
+  color: white;
+  transition: 0.2s;
+} */
+.bottom-nav svg {
+  position: relative;
+  top: 8px;
+  left: 488px;
+  color: #96999E;
+}
+
+@media (max-width: 1024px) {
+  .developer-name-description-profilephoto {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .project-items-header, .open-source-header {
+    width: 40%;
+  }
+  .open-source-header {
+    right: 0;
+  }
+  .education-date,
+  .education-date-2nd,
+  .education-date-3rd,
+  .work-experience-date {
+    margin-left: 0;
+    display: block;
+    margin-top: 8px;
+  }
+  .project-items, .open-source-items {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .about-me-header,
+  .work-experience-header,
+  .education,
+  .projects,
+  .open-source,
+  .skills {
+    width: 90%;
+  }
+  .project-items-header, .open-source-header {
+    width: 100%;
+    padding: 15px;
+  }
+  .bottom-nav svg {
+    left: 0;
+    display: block;
+    margin: auto;
+  }
+  .profilephoto {
+    width: 120px;
+    height: auto;
+  }
+  .white-tags {
+    font-size: xx-small;
+    padding: 3px 5px;
+    margin: 3px;
+  }
+  .white-tags-3 {
+    font-size: 13px;
+    padding: 10px;
+  }
+  .social-icon {
+    padding: 5px;
+    width: 18px;
+    height: 18px;
+  }
+}
+@media (max-width: 480px) {
+  .developer-name-description-profilephoto h1 {
+    font-size: 18px;
+  }
+  .developer-name-description-profilephoto p,
+  .about-me-header p,
+  .education p,
+  .work-experience-header li {
+    font-size: 12px;
+  }
+  .about-me-header h1,
+  .education h1,
+  .work-experience-header h1,
+  .skills h1,
+  .projects h1,
+  .open-source h1 {
+    font-size: 1rem;
+  }
+  .map {
+    font-size: xx-small;
+  }
+  .bottom-nav {
+    font-size: 12px;
+  }
+  .bottom-nav svg {
+    display: none;
+  }
+  .project-items-header,
+  .open-source-header {
+    padding-left: 10px;
+  }
+} /*# sourceMappingURL=style.css.map */
